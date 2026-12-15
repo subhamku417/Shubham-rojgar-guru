@@ -1,0 +1,8 @@
+{
+  "appId": "in.shubhamrojgarguru.app",
+  "appName": "Shubham Rojgar Guru",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
